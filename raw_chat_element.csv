@@ -1,0 +1,5 @@
+t,question,reply
+0,"Hi! Could you please let me know how many foxes and rabbits you see in the forest at time t = 0? Whole numbers are perfect, and rough estimates are fine. Thanks!",150 50
+2,Hey there! Could you please check the forest and tell me the rough whole number counts for the foxes and rabbits you see at t = 2? Thanks!,"t = 50 foxex,150"
+4,"Hey! Could you tell me how many foxes and rabbits you see at t = 4? Whole numbers are best, but rough estimates are fine. Thanks!","t = 29 foxes, rabbit= 130"
+6,Hi! Could you please provide the rough whole number estimates for the foxes and rabbits you see in the forest at t = 6?,

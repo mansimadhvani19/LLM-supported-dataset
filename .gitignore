@@ -1,0 +1,9 @@
+.venv/
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+__pycache__/
+.mypy_cache/
+.venv_sindy/
+__pycache__/

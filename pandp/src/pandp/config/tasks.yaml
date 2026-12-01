@@ -1,0 +1,54 @@
+figure_analysis_task:
+  description: >
+    Inspect the predator-prey simulation figure located at {image_path}.
+    You MUST call the Image Description Tool with that exact path to see the image -
+    do not describe it from memory or assumptions.
+    From the tool's response, pull out concrete facts: axis labels and ranges,
+    each plotted series and its colour, legend entries, number and timing of
+    oscillation peaks, amplitudes, whether oscillations grow/decay/stay steady,
+    and the phase relationship between predator and prey populations.
+  expected_output: >
+    A structured list of factual observations about the figure, grouped under
+    headings: Axes, Series, Oscillation behaviour, Predator-prey phase relation,
+    Anything notable.
+  agent: vision_analyst
+
+reporting_task:
+  description: >
+    Using only the observations from the figure analysis, write a human-readable
+    report about this Lotka-Volterra predator-prey simulation. Explain in plain
+    language what the plot shows and what it means ecologically (why the
+    populations oscillate, why predator peaks lag prey peaks, whether the system
+    looks stable). Keep it accurate to the observations - do not invent numbers.
+  expected_output: >
+    A markdown report (no code fences) with these sections:
+    # Predator-Prey Simulation Report
+    ## Overview
+    ## What the plot shows
+    ## Interpretation of the dynamics
+    ## Notable observations
+    ## Summary
+  agent: reporting_analyst
+
+followup_task:
+  description: >
+    A user is chatting with you about the predator-prey simulation report below.
+    Use ONLY the report as ground truth for facts about the simulation. If the
+    conversation history contains earlier answers you gave, stay consistent with
+    them. If the question asks about something the report does not cover, say so
+    honestly rather than inventing details.
+
+    Report:
+    ---
+    {report}
+    ---
+
+    Conversation so far:
+    {history}
+
+    New question: {question}
+  expected_output: >
+    A clear, direct, conversational answer to the new question - a few sentences
+    to a short paragraph, grounded in the report content above. Use a short list
+    only if the question calls for enumerating multiple items.
+  agent: reporting_analyst

@@ -1,0 +1,35 @@
+[project]
+name = "pandp"
+version = "0.1.0"
+description = "pandp using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.6.1",
+    "openai>=1.40",
+    "python-dotenv>=1.0",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "snakes==0.9.33",
+    "snakes-spn @ git+https://github.com/xenomorph1096/snakes_spn.git@ed73de60ab5be3242366960197f7f5c948a2afcc",
+]
+
+[project.scripts]
+pandp = "pandp.main:run"
+run_crew = "pandp.main:run"
+train = "pandp.main:train"
+replay = "pandp.main:replay"
+test = "pandp.main:test"
+run_with_trigger = "pandp.main:run_with_trigger"
+simulate = "pandp.main:simulate_user_input"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.crewai]
+type = "crew"

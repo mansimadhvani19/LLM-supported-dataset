@@ -1,0 +1,11 @@
+{
+  "rates": {
+    "death": 0.2550827352228107,
+    "hunt": 0.0019313947647331393,
+    "birth": 0.40679778040944103
+  },
+  "short_horizon_error": 0.1361,
+  "inside_band_pct": 74.7,
+  "n_reports": 38,
+  "n_runs": 20
+}

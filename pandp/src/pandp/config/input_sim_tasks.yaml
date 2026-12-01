@@ -1,0 +1,93 @@
+route_message_task:
+  description: >
+    You are chatting with a user about a Lotka-Volterra CPN (Coloured Petri
+    Net) predator-prey simulation. The five input values it can be run with
+    are exactly these keys: pred0 (initial predator population, integer),
+    prey0 (initial prey population, integer), hunt_rate_coef (float),
+    predator_death_coef (float), prey_birth_coef (float).
+
+    Current known input values (used for any value the user does not
+    mention): {current_params}
+    Has a simulation already been run in this conversation: {has_run}
+
+    Conversation so far:
+    {history}
+
+    New user message: {message}
+
+    Decide exactly one of two things about the new message:
+    - "simulate": the user wants to run (or re-run) the simulation - this
+      covers giving some or all input values, asking to run/try/simulate,
+      asking to change or set a value and re-run, or (when no simulation has
+      been run yet) anything that is not clearly a question about results
+      that do not exist yet.
+    - "followup": the user is asking a question or requesting an explanation
+      about a simulation that has already run, with no new/changed input
+      values in this message.
+
+    If the action is "simulate", extract ONLY the input values the user
+    explicitly mentioned or changed in THIS message, using the exact keys
+    above. Do not include a key the user did not mention in this message -
+    unmentioned values stay at their current known value, which you are not
+    responsible for filling in.
+
+    Respond with ONLY a single-line JSON object, no prose, no markdown code
+    fences, no explanation, in exactly this shape:
+    {{"action": "simulate", "params": {{"pred0": 60}}}}
+    or, for a question:
+    {{"action": "followup", "params": {{}}}}
+  expected_output: >
+    A single-line JSON object with keys "action" ("simulate" or "followup")
+    and "params" (an object containing only the input keys the user
+    explicitly mentioned in this message) - nothing else, no code fences.
+  agent: simulation_chat_analyst
+
+single_sample_report_task:
+  description: >
+    The user supplied one custom, non-randomised set of inputs for the
+    Lotka-Volterra CPN model, and it has already been simulated and put
+    through the automated graph tests. The exact facts, as JSON, are:
+
+    {sample_json}
+
+    Write a human-readable markdown report that: (1) explains what these
+    input parameters mean (initial predator/prey populations, hunt-rate,
+    predator-death-rate and prey-birth-rate coefficients), (2) describes what
+    the resulting simulation shows (population peaks, whether it oscillates,
+    the phase relationship between predator and prey), and (3) explains the
+    outcome of each automated test (oscillatory, predator_lags_prey) and the
+    overall pass/fail verdict, in plain language a non-specialist can follow.
+    Base every number strictly on the JSON above - do not invent or guess
+    values that are not present in it.
+  expected_output: >
+    A markdown report (no code fences) with these sections:
+    # Custom-Input CPN Simulation & Test Report
+    ## Input parameters
+    ## Simulation results
+    ## Automated test results
+    ## Interpretation
+    ## Conclusion
+  agent: simulation_chat_analyst
+
+followup_task:
+  description: >
+    A user is chatting with you about the CPN simulation report below. Use
+    ONLY the report as ground truth for facts about the simulation and test
+    results. If the conversation history contains earlier answers you gave,
+    stay consistent with them. If the question asks about something the
+    report does not cover, say so honestly rather than inventing details.
+
+    Report:
+    ---
+    {report}
+    ---
+
+    Conversation so far:
+    {history}
+
+    New question: {question}
+  expected_output: >
+    A clear, direct, conversational answer to the new question - a few sentences
+    to a short paragraph, grounded in the report content above. Use a short list
+    only if the question calls for enumerating multiple items.
+  agent: simulation_chat_analyst

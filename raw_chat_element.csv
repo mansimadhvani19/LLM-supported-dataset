@@ -1,5 +1,24 @@
 t,question,reply
-0,"Hi! Could you please let me know how many foxes and rabbits you see in the forest at time t = 0? Whole numbers are perfect, and rough estimates are fine. Thanks!",150 50
-2,Hey there! Could you please check the forest and tell me the rough whole number counts for the foxes and rabbits you see at t = 2? Thanks!,"t = 50 foxex,150"
-4,"Hey! Could you tell me how many foxes and rabbits you see at t = 4? Whole numbers are best, but rough estimates are fine. Thanks!","t = 29 foxes, rabbit= 130"
-6,Hi! Could you please provide the rough whole number estimates for the foxes and rabbits you see in the forest at t = 6?,
+0,"Hi! At t = 0, could you please give me the whole number counts of foxes and rabbits you see in the forest? Rough estimates are fine!",50 150
+2,Hi! Could you please let me know how many foxes and rabbits you spot in the forest at t = 2? Please provide rough whole-number estimates when you can. Thanks!,75 350
+4,Hi! Could you please tell me how many foxes and rabbits you see in the forest at t = 4? Rough estimates of whole numbers are totally fine. Thanks!,250 530
+6,"Hi! Could you please let me know how many foxes and rabbits you see in the forest at t = 6? Whole numbers are preferred, but rough estimates are fine. Thanks!",750 200
+8,Hi! Could you tell me how many foxes and rabbits you see in the forest? Rough whole number estimates for t = 8 are fine. Thanks!,550 40
+10,"Hi! Could you please tell me how many foxes and rabbits you see at t = 10? Please provide whole numbers, but rough estimates are fine!",350 40
+12,Hi! Could you please let me know how many foxes and rabbits you see in the forest at t = 12? Please provide the counts as whole numbers; rough estimates are fine. Thanks!,230 50
+14,"Hi! Could you please share how many foxes and rabbits you see? I'm looking for whole numbers, but rough estimates are fine. Please let me know the counts for t = 14. Thanks!",160 60
+16,"Hi there! Could you please let me know how many foxes and rabbits you see in the forest at t = 16? Whole numbers would be great, but a rough estimate works too!",120 110
+18,"Hi there! Could you please let me know how many foxes and rabbits you see at t = 18? Please provide whole numbers, but rough estimates are fine. Thanks!",150 150
+20,Hi! Could you please let me know how many foxes and rabbits you see in the forest? I need rough whole-number estimates for the population counts at t = 20. Thanks!,200 200
+22,"Hi! Could you check the forest at t = 22 and let me know how many foxes and rabbits you see? Please provide whole numbers, but rough estimates are fine.",280 250
+24,Hi! Could you please check the forest and let me know the rough whole number counts for the foxes and rabbits at t = 24? Thanks!,350 200
+26,"Hi! Could you please check the forest and let me know how many foxes and rabbits you see? I need the counts for t = 26. Please give whole numbers if you can, but a rough estimate is fine!",380 120
+28,"Hi! Could you please check the forest and let me know how many foxes and rabbits you see? I need the whole numbers for t = 28, but rough estimates are fine. Thanks!",300 80
+30,"Hi there! Could you please check the graph and let me know how many foxes and how many rabbits you see in the forest at t = 30? I’d appreciate whole numbers, but rough estimates are totally fine. Thanks so much!",220 80
+32,"Hi there! Could you please let me know roughly how many foxes and rabbits you see in the forest at t = 32? Please share whole numbers, but rough estimates are fine. Thanks!",200 70
+34,Hi! Could you please look in the forest and let me know how many foxes and rabbits you see? I need rough whole number estimates for t = 34. Thanks!,130 115
+36,Hi there! Could you please let me know how many foxes and rabbits you see in the forest? Rough estimates in whole numbers are fine for t = 36. Thanks!,140 200
+38,"Hi! Could you please tell me how many foxes and rabbits you see in the forest at t = 38? I need whole numbers, but rough estimates are fine. Thanks!",200 300
+40,"Hi! Could you please let me know how many foxes and rabbits you see at t = 40? We're looking for whole numbers, but rough estimates are fine. Thanks!",350 450
+42,Hi! Could you please give me rough estimates for the number of foxes and rabbits you see in the forest at t = 42? Please stick to whole numbers if possible.,400 140
+44,Hi! Could you please tell me the whole number counts for foxes and rabbits at t = 44? Rough estimates are fine. Thanks!,350 80

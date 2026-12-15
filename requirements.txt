@@ -1,3 +1,7 @@
+# Requirements for the LLM-supported-dataset project (all scripts in the main folder).
+# Install with:  python -m pip install -r requirements.txt
+# Note: the pysindy line below needs Git installed. Without Git, install it with:  python -m pip install pysindy
+
 -i https://pypi.org/simple
 astroid==4.0.4; python_full_version >= '3.10.0'
 autopep8==2.3.2; python_version >= '3.9'
@@ -37,10 +41,22 @@ scikit-learn==1.9.0; python_version >= '3.11'
 scipy==1.17.1; python_version >= '3.11'
 six==1.17.0; python_version >= '2.7' and python_version not in '3.0, 3.1, 3.2'
 snakes==0.9.33
-snakes-spn @ git+https://github.com/xenomorph1096/snakes_spn.git@ed73de60ab5be3242366960197f7f5c948a2afcc
+snakes-spn @ https://github.com/xenomorph1096/snakes_spn/archive/ed73de60ab5be3242366960197f7f5c948a2afcc.zip
 threadpoolctl==3.6.0; python_version >= '3.9'
 tomlkit==0.15.0; python_version >= '3.9'
 tqdm==4.68.4; python_version >= '3.8'
 typing-extensions==4.16.0; python_version >= '3.9'
 yapf==0.43.0; python_version >= '3.7'
 zipp==4.1.0; python_version >= '3.10'
+
+# --- LLM agents: collect_element.py, collect.py, llm_test.py, test_api.py ---
+crewai
+litellm
+openai
+
+# --- RL and Element: sb3_rl_limited.py, fit_new_model.py, rl_element_watch.py, element_io.py ---
+# stable-baselines3 also installs PyTorch
+stable-baselines3==2.9.2
+gymnasium==1.4.0
+matrix-nio==0.26.0
+python-dotenv==1.2.4
